@@ -9,8 +9,8 @@
 - Always up for **problem-solving** and **system design challenges**.  
 
 ## 🔧 Tech Stack  
-- **Languages:** Java, Groovy, Go (learning)  
-- **Backend:** Spring Boot, Ratpack, AWS Lambda  
+- **Languages:** Java, Groovy
+- **Backend:** Spring Boot, Ratpack, AWS Serverless  
 - **Cloud & Infra:** AWS (API Gateway, S3, RDS, SQS, DynamoDB)  
 - **Databases:** PostgreSQL, SQLite, SQL, DynamoDB
 - **Frontend:** HTML, React (beginner)  
