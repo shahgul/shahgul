@@ -5,7 +5,6 @@
 ## 🚀 About Me  
 - Building **scalable and high-performance APIs** using Java, Groovy, and AWS.  
 - Passionate about **backend development**, event-driven systems, and **real-time data processing**.  
-- Exploring **Go (Golang)** and **modern web technologies**.  
 - Always up for **problem-solving** and **system design challenges**.  
 
 ## 🔧 Tech Stack  
